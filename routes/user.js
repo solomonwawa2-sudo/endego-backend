@@ -1,6 +1,6 @@
 const express = require('express');
 const mongoose = require('mongoose');
-const User = require('../models/User');
+const User = require('../models/user');
 const auth = require('../middleware/auth');
 const createNotification = require('../utils/createNotification');
 const router = express.Router();
